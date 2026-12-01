@@ -1,0 +1,10 @@
+{
+  "name": "next-workspace",
+  "private": true,
+  "packageManager": "pnpm@12.16.1",
+  "scripts": {
+    "dev": "pnpm --dir nextjs-dashboard dev",
+    "build": "pnpm --dir nextjs-dashboard build",
+    "start": "pnpm --dir nextjs-dashboard start"
+  }
+}
